@@ -27,7 +27,7 @@
 | Network Traffic Analysis | Wireshark PCAP investigation & report | 📅 Planned |
 
 ## Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](www.linkedin.com/in/rishikumarp)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/www.linkedin.com/in/rishikumarp)
 
 ---
 *Actively seeking internship or entry-level roles in cloud security / SOC analysis*
