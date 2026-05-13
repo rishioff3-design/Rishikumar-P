@@ -2,7 +2,7 @@
 
 🎓 IT Graduate | Aspiring Cloud Security Analyst  
 📍 Karaikudi, India  
-🔐 Currently studying for SC-900 | Building hands-on security skills
+🔐 Building hands-on security skills
 
 ## What I'm working on
 - SC-900 (Microsoft Security, Compliance & Identity) — in progress
@@ -22,9 +22,6 @@
 | Project | Description | Status |
 |---------|-------------|--------|
 | Home SOC Lab | Splunk SIEM setup with log analysis & alerting | 🔨 In progress |
-| Phishing Analyser | Python tool to analyse email headers & URLs | 📅 Planned |
-| Azure Security Audit | Cloud misconfiguration detection & remediation | 📅 Planned |
-| Network Traffic Analysis | Wireshark PCAP investigation & report | 📅 Planned |
 
 ## Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/www.linkedin.com/in/rishikumarp)
