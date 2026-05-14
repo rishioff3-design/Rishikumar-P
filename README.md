@@ -16,7 +16,6 @@
 
 ## Certifications
 - CISCO - Introduction to cybersecurity
-- SC-900 — in progress (expected: [Month] 2026)
 
 ## Projects (building now)
 | Project | Description | Status |
